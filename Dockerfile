@@ -1,4 +1,4 @@
-FROM python:3.10-slim-bookworm
+FROM python:3.11.7
 
 # Install all the required packages
 WORKDIR /usr/src/app
