@@ -10,8 +10,8 @@ def is_enabled(value, default):
         return default
 # Bot information
 SESSION = environ.get('SESSION', 'JACK_ROBOT')
-API_ID = ''
-API_HASH = ''
+API_ID = '5499921298'
+API_HASH = 'e705c08cb069aa050e4397721fbeaa45'
 BOT_TOKEN = '' 
 
 # Bot settings
